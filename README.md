@@ -4165,6 +4165,7 @@ _Add the group of your city/country here (send **PR**)_
 - [Go database/sql tutorial](http://go-database-sql.org/) - Introduction to database/sql.
 - [Go in 7 days](https://github.com/harrytran103/7_days_of_go) - Learn everything about Go in 7 days (from a Nodejs developer).
 - [Go Language Tutorial](https://www.tpointtech.com/go-tutorial) - Learn Go language Tutorial.
+- [Go Playbook](https://sha-hin.dev/go-playbook/) - Learn Go in 6 weeks as a PHP/Laravel developer, with each idea compared with PHP.
 - [Go Tutorial](https://www.tutorialspoint.com/go/index.htm) - Learn Go programming.
 - [Go WebAssembly Tutorial - Building a Simple Calculator](https://tutorialedge.net/golang/go-webassembly-tutorial/)
 - [go-clean-template](https://github.com/evrone/go-clean-template) - Clean Architecture template for Golang services.
